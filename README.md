@@ -29,6 +29,18 @@ python3 -m venv .venv
 
 Para ver quadros avulsos (instantes em segundos), use `preview 0,60,111`. As imagens ficam em `saida/tmp/`.
 
+## Skill para outros dados
+
+`skill/video-progresso-barras/` é uma skill do Claude que gera o mesmo modelo de vídeo a partir de outras fontes (XLSX, CSV ou JSON; dados mensais, trimestrais ou anuais; correção por CPI ou IPCA). Os campos da configuração estão em [`references/configuracao.md`](skill/video-progresso-barras/references/configuracao.md).
+
+Para instalar no Claude Code, a partir da pasta do repositório:
+
+```bash
+mkdir -p ~/.claude/skills && cp -R skill/video-progresso-barras ~/.claude/skills/
+```
+
+Ela traz as próprias bandeiras, mapa, fonte e índice CPI, com as licenças em `assets/`.
+
 ## Método
 
 - Cada valor é a soma dos últimos 12 meses; o vídeo vai de dezembro de 1997 a novembro de 2026.
